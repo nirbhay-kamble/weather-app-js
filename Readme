@@ -1,0 +1,16 @@
+# Weather App 🌦️
+
+A simple weather application built with HTML, CSS, and JavaScript using the OpenWeatherMap API.
+
+## Features
+- Search weather by city
+- Shows temperature and description
+- Uses Fetch API
+
+## Setup
+1. Get API key from https://openweathermap.org
+2. Paste it in script.js:
+   const apiKey = "YOUR_API_KEY";
+
+## Author
+Nirbhay Kamble
